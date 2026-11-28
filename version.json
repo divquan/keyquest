@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "notes": "Games now use only the keys you have learned, and get harder as you improve.",
- "file": "KeyQuest-Setup-1.1.0.exe",
- "sha256": "3bdef376de8d3b9920e65763cf1dd75e64982fa8e423d776971cf2f40ba44e13"
+ "version": "1.2.0",
+ "notes": "New Challenge Tower: race your own ghost, beat six island bosses, and take turns with friends in Hot Seat.",
+ "file": "KeyQuest-Setup-1.2.0.exe",
+ "sha256": "f95c10ac07332b8a75a6d5528d16e44bb455dd4a09c782d357f2043ad5f5c707"
 }
